@@ -1,0 +1,13 @@
+## Interface: 16001
+## Title: ForeverForge Broker
+## Notes: Opens Forge and ForgeUI settings from Bazooka or another LibDataBroker display.
+## Author: Baraius
+## Version: 1.0.1
+## Dependencies: ForeverForge
+## OptionalDeps: ForeverForge_UI
+## IconTexture: Interface\AddOns\ForeverForge\Media\Textures\Logo
+
+Libs\LibStub.lua
+Libs\CallbackHandler-1.0.lua
+Libs\LibDataBroker-1.1.lua
+Broker.lua
