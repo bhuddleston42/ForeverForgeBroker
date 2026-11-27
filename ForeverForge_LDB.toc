@@ -3,6 +3,7 @@
 ## Notes: Opens Forge and ForgeUI settings from Bazooka or another LibDataBroker display.
 ## Author: Baraius
 ## Version: 1.0.1
+## X-Curse-Project-ID: 1836157
 ## Dependencies: ForeverForge
 ## OptionalDeps: ForeverForge_UI
 ## IconTexture: Interface\AddOns\ForeverForge\Media\Textures\Logo
