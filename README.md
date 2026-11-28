@@ -1,28 +1,16 @@
 # ForeverForge Broker
 
-Open ForeverForge settings and layout controls from a broker bar.
+Open Forge settings and available ForgeUI layout controls from a LibDataBroker bar in WoW Forever.
 
-For **World of Warcraft: Forever** (interface 16001).
+- Left-click opens ForeverForge settings.
+- With ForeverForge UI enabled, right-click opens ForgeUI settings.
+- Shift-left-click toggles ForgeUI frame movement when that UI module is available.
 
-- Convenient ForeverForge and ForgeUI controls.
-- Access to available frame-moving and configuration tools.
-- Standalone companion with no copied upstream UI suite.
+## Setup
 
-## Requirements
+Requires [ForeverForge](https://www.curseforge.com/wow/addons/foreverforge). ForeverForge UI is optional. Use a LibDataBroker display such as Bazooka and enable **ForeverForge**, labeled **Forge**.
 
-ForeverForge
-
-Optional integrations: ForeverForge_UI.
-
-A LibDataBroker display such as Bazooka is needed to show broker controls.
-
-## Controls
-
-Use the ForeverForge broker object.
-
-## Installation
-
-Install through CurseForge or extract the ZIP into your Forever Interface/AddOns folder. Keep the packaged folder name `ForeverForge_LDB` unchanged; this also preserves existing saved settings. Enable the listed dependencies.
+[Source code](https://github.com/bhuddleston42/ForeverForgeBroker) · [Report an issue](https://github.com/bhuddleston42/ForeverForgeBroker/issues)
 
 ## Publishing
 
