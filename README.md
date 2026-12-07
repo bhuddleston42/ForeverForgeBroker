@@ -2,6 +2,8 @@
 
 Open Forge settings and available ForgeUI layout controls from a LibDataBroker bar in WoW Forever.
 
+![Forge settings and layout shortcuts](https://media.forgecdn.net/attachments/2316/13/foreverforge-broker-png.png)
+
 - Left-click opens ForeverForge settings.
 - With ForeverForge UI enabled, right-click opens ForgeUI settings.
 - Shift-left-click toggles ForgeUI frame movement when that UI module is available.
@@ -10,7 +12,7 @@ Open Forge settings and available ForgeUI layout controls from a LibDataBroker b
 
 Requires [ForeverForge](https://www.curseforge.com/wow/addons/foreverforge). ForeverForge UI is optional.
 
-## Put it on your bar
+## What's a broker?
 
 A broker is a small icon or live readout from an addon. Choose **ForeverForge** to open Forge settings from the bar. Some displays label it **Forge**.
 
