@@ -8,7 +8,15 @@ Open Forge settings and available ForgeUI layout controls from a LibDataBroker b
 
 ## Setup
 
-Requires [ForeverForge](https://www.curseforge.com/wow/addons/foreverforge). ForeverForge UI is optional. Use a LibDataBroker display such as Bazooka and enable **ForeverForge**, labeled **Forge**.
+Requires [ForeverForge](https://www.curseforge.com/wow/addons/foreverforge). ForeverForge UI is optional.
+
+## Put it on your bar
+
+A broker is a small icon or live readout from an addon. Choose **ForeverForge** to open Forge settings from the bar. Some displays label it **Forge**.
+
+- **Ellesmere UI** — In Data Bars, add a **Broker Plugin** block and choose the source.
+- **Daylight** — Pick the broker for a **Data Texts** slot in the Info Panel.
+- **Standalone bars** — Try the new [Broker Warden](https://github.com/bhuddleston42/BrokerWarden), Titan Panel or Bazooka. One display is enough.
 
 [Source code](https://github.com/bhuddleston42/ForeverForgeBroker) · [Report an issue](https://github.com/bhuddleston42/ForeverForgeBroker/issues)
 
