@@ -13,8 +13,8 @@ end
 
 LDB:NewDataObject("ForeverForge", {
     type = "launcher",
-    label = "Forge",
-    text = "Forge",
+    label = "ForeverForge",
+    text = "ForeverForge",
     icon = [[Interface\AddOns\ForeverForge\Media\Textures\Logo]],
     OnClick = function(_, button)
         if button ~= "LeftButton" and button ~= "RightButton" then return end

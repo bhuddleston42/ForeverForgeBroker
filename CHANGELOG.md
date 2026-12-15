@@ -1,3 +1,7 @@
+## 1.0.2
+
+- The broker label, text and tooltip now use ForeverForge consistently.
+
 ## 1.0.1
 
 - Published the standalone ForeverForge Broker companion for WoW Forever.
