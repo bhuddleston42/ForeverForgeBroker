@@ -29,7 +29,15 @@ LDB:NewDataObject("ForeverForge", {
         end
     end,
     OnTooltipShow = function(tooltip)
-        tooltip:AddLine("ForeverForge")
+        if not tooltip.NumLines or tooltip:NumLines()==0 then tooltip:AddLine("ForeverForge") end
+        local locks=ForeverForge and ForeverForge.Locks
+        local frames=locks and locks.custom and locks.custom.ui
+        if frames and frames.isLocked then
+            local ok,locked=pcall(frames.isLocked)
+            if ok and type(locked)=="boolean" then
+                tooltip:AddLine(locked and "UI frames locked" or "UI frames unlocked",.55,.85,1)
+            end
+        end
         tooltip:AddLine("Left-click: Forge settings", 1, 1, 1)
         if uiCommand() then
             tooltip:AddLine("Right-click: ForgeUI settings", 1, 1, 1)

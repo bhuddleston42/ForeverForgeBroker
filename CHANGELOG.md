@@ -1,3 +1,7 @@
+## 1.0.3
+
+- Show whether the Forge frames are locked when that information is available.
+
 ## 1.0.2
 
 - The broker label, text and tooltip now use ForeverForge consistently.

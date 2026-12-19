@@ -14,7 +14,7 @@ Requires [ForeverForge](https://www.curseforge.com/wow/addons/foreverforge). For
 
 ## What's a broker?
 
-A broker is a small icon or live readout from an addon. Choose **ForeverForge** to open Forge settings from the bar.
+A broker is a small icon or live readout from an addon. Hover over **ForeverForge** to check whether UI frames are locked when Forge exposes that status. Click to open Forge settings.
 
 - **Ellesmere UI** — In Data Bars, add a **Broker Plugin** block and choose the source.
 - **Daylight** — Pick the broker for a **Data Texts** slot in the Info Panel.

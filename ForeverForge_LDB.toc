@@ -2,7 +2,7 @@
 ## Title: ForeverForge Broker
 ## Notes: Opens Forge and ForgeUI settings from Bazooka or another LibDataBroker display.
 ## Author: Baraius
-## Version: 1.0.2
+## Version: 1.0.3
 ## X-Curse-Project-ID: 1836157
 ## Dependencies: ForeverForge
 ## OptionalDeps: ForeverForge_UI
